@@ -1114,6 +1114,7 @@ export type RoutePath =
   | `/ele.me/open/announce`
   | `/elecfans/article/:atype`
   | `/elecfans/soft/:atype`
+  | `/electronicsforu/:category?`
   | `/eleduck/jobs`
   | `/eleduck/posts/:id?`
   | `/elevenlabs/blog`
@@ -2153,6 +2154,7 @@ export type RoutePath =
   | `/linkresearcher/:params`
   | `/linovelib/novel/:id`
   | `/linovelib/volume/:id`
+  | `/liquidai/blog`
   | `/liquipedia/counterstrike/matches/:team`
   | `/liquipedia/dota2/matches/:id`
   | `/lit/jwc`
@@ -2673,6 +2675,7 @@ export type RoutePath =
   | `/openrice/:lang/hongkong/offers`
   | `/openrice/:lang/hongkong/promos`
   | `/openrice/:lang/hongkong/voting/top/:categoryKey`
+  | `/opensourceforu/:category?`
   | `/openwrt/releases/:brand/:model`
   | `/orcid/:id`
   | `/oreno3d/authors/:authorid/:sort/:pagelimit?`
