@@ -3242,6 +3242,29 @@
       }
     ]
   },
+  "stackoverflow.blog": {
+    "_name": "Stack Overflow Blog",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/stackoverflow",
+        "source": [
+          "/",
+          "/feed"
+        ],
+        "target": "/stackoverflow/"
+      },
+      {
+        "title": "The Overflow Newsletter",
+        "docs": "https://docs.rsshub.app/routes/stackoverflow",
+        "source": [
+          "/newsletter/",
+          "/newsletter/:slug"
+        ],
+        "target": "/stackoverflow/newsletter"
+      }
+    ]
+  },
   "tqyb.com.cn": {
     "_name": "广东天气",
     "www": [
@@ -4841,6 +4864,27 @@
           "/newswire"
         ],
         "target": "/rockstargames/newswire"
+      }
+    ]
+  },
+  "ruralindiaonline.org": {
+    "_name": "People's Archive of Rural India",
+    ".": [
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/ruralindiaonline",
+        "source": [
+          "/articles"
+        ],
+        "target": "/ruralindiaonline/articles"
+      },
+      {
+        "title": "Library",
+        "docs": "https://docs.rsshub.app/routes/ruralindiaonline",
+        "source": [
+          "/library"
+        ],
+        "target": "/ruralindiaonline/library/latest"
       }
     ]
   },
@@ -11627,6 +11671,21 @@
           "/group/:type"
         ],
         "target": "/aliyun/developer/group/:type"
+      }
+    ]
+  },
+  "allenai.org": {
+    "_name": "Ai2",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/allenai",
+        "source": [
+          "/research",
+          "/blog",
+          "/rss.xml"
+        ],
+        "target": "/allenai/blog"
       }
     ]
   },
@@ -25230,6 +25289,19 @@
           "/djhd/djhd.htm"
         ],
         "target": "/hbut/scs/djhd"
+      }
+    ]
+  },
+  "hckrnews.com": {
+    "_name": "hckr news",
+    ".": [
+      {
+        "title": "Top Stories",
+        "docs": "https://docs.rsshub.app/routes/hckrnews",
+        "source": [
+          "/"
+        ],
+        "target": "/hckrnews/"
       }
     ]
   },
@@ -46885,6 +46957,14 @@
   "techcrunch.com": {
     "_name": "TechCrunch",
     ".": [
+      {
+        "title": "Homepage Sections",
+        "docs": "https://docs.rsshub.app/routes/techcrunch",
+        "source": [
+          "/"
+        ],
+        "target": "/techcrunch/home/top-headlines"
+      },
       {
         "title": "News",
         "docs": "https://docs.rsshub.app/routes/techcrunch",

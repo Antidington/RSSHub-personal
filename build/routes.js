@@ -12022,6 +12022,81 @@ export default {
     "url": "snowpeak.com",
     "lang": "en"
   },
+  "stackoverflow": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "name": "Blog",
+        "url": "stackoverflow.blog",
+        "example": "/stackoverflow",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "description": "Full-text version of the official blog feed (<https://stackoverflow.blog/feed>), which only carries summaries. Includes the same posts, with podcast and video embeds. Fetches 20 posts by default; use the `limit` parameter for more.",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "stackoverflow.blog/",
+              "stackoverflow.blog/feed"
+            ],
+            "target": "/"
+          }
+        ],
+        "location": "index.tsx",
+        "module": () => import('@/routes/stackoverflow/index.tsx')
+      },
+      "/newsletter": {
+        "path": "/newsletter",
+        "name": "The Overflow Newsletter",
+        "url": "stackoverflow.blog/newsletter/",
+        "example": "/stackoverflow/newsletter",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "description": "Full issues of The Overflow, the weekly Stack Overflow newsletter: the editorial intro, stories from the blog, interesting questions and links from around the web.",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "stackoverflow.blog/newsletter/",
+              "stackoverflow.blog/newsletter/:slug"
+            ],
+            "target": "/newsletter"
+          }
+        ],
+        "location": "newsletter.tsx",
+        "module": () => import('@/routes/stackoverflow/newsletter.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Stack Overflow Blog",
+    "url": "stackoverflow.blog",
+    "lang": "en",
+    "description": "Essays, opinions, podcasts and the weekly newsletter from Stack Overflow."
+  },
   "tqyb": {
     "routes": {
       "/sncsyjxh": {
@@ -18682,6 +18757,95 @@ export default {
     "name": "每日赛车",
     "url": "www.romielf.com",
     "lang": "zh-CN"
+  },
+  "ruralindiaonline": {
+    "routes": {
+      "/articles": {
+        "path": "/articles",
+        "name": "Articles",
+        "url": "ruralindiaonline.org/articles",
+        "example": "/ruralindiaonline/articles",
+        "description": "The latest English stories from PARI, with the full article text, photographs with captions and embedded videos.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "ruralindiaonline.org/articles"
+            ],
+            "target": "/articles"
+          }
+        ],
+        "view": 0,
+        "location": "articles.ts",
+        "module": () => import('@/routes/ruralindiaonline/articles.ts')
+      },
+      "/library/:section?": {
+        "path": "/library/:section?",
+        "name": "Library",
+        "url": "ruralindiaonline.org/library",
+        "example": "/ruralindiaonline/library/latest",
+        "parameters": {
+          "section": {
+            "description": "Section of the library home page",
+            "default": "latest",
+            "options": [
+              {
+                "value": "latest",
+                "label": "New to the Library"
+              },
+              {
+                "value": "featured",
+                "label": "Featured"
+              }
+            ]
+          }
+        },
+        "description": "Reports from the PARI Library home page: `latest` is the 'New to the Library' shelf and `featured` is the curated 'Featured' collection. Each item includes the cover, the report's credits, PARI's summary and highlights, and the PDF as an enclosure.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "ruralindiaonline.org/library"
+            ],
+            "target": "/library/latest"
+          }
+        ],
+        "view": 0,
+        "location": "library.ts",
+        "module": () => import('@/routes/ruralindiaonline/library.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "People's Archive of Rural India",
+    "url": "ruralindiaonline.org",
+    "description": "PARI is a living journal and archive documenting the lives of everyday rural India through stories, photographs, videos and a free library of reports.",
+    "lang": "en"
   },
   "sctv": {
     "routes": {
@@ -34475,6 +34639,37 @@ export default {
       "other"
     ],
     "lang": "zh-CN"
+  },
+  "allenai": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "name": "Blog",
+        "url": "allenai.org/research",
+        "example": "/allenai/blog",
+        "categories": [
+          "programming"
+        ],
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "allenai.org/research",
+              "allenai.org/blog",
+              "allenai.org/rss.xml"
+            ],
+            "target": "/blog"
+          }
+        ],
+        "location": "blog.ts",
+        "module": () => import('@/routes/allenai/blog.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Ai2",
+    "url": "allenai.org"
   },
   "allpoetry": {
     "routes": {
@@ -68851,6 +69046,75 @@ export default {
       "university"
     ],
     "lang": "zh-CN"
+  },
+  "hckrnews": {
+    "routes": {
+      "/:filter?": {
+        "path": "/:filter?",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "example": "/hckrnews/20",
+        "parameters": {
+          "filter": {
+            "description": "One of the site’s own views, default to `20`",
+            "default": "20",
+            "options": [
+              {
+                "value": "10",
+                "label": "top 10"
+              },
+              {
+                "value": "20",
+                "label": "top 20"
+              },
+              {
+                "value": "half",
+                "label": "top 50%"
+              },
+              {
+                "value": "homepage",
+                "label": "homepage"
+              },
+              {
+                "value": "all",
+                "label": "all"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "hckrnews.com/"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "Top Stories",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "url": "hckrnews.com/",
+        "description": "Hacker News stories from today and the latest complete day (UTC), as shown on hckrnews.com with the selected view applied.\n\n- `10` / `20`: the day's 10 or 20 highest-scoring stories. The site scales this down for a partial day, so today's list grows through the day\n- `half`: the top 50% of the day's stories by points\n- `homepage`: stories that reached the Hacker News front page\n- `all`: every story of the day\n\nEach item links to the story and carries its points, comment count and Hacker News discussion link. Ask HN and other text posts include the post body.",
+        "location": "index.ts",
+        "module": () => import('@/routes/hckrnews/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "hckr news",
+    "url": "hckrnews.com",
+    "description": "An unofficial, alternative Hacker News interface that lists stories by the day they appeared, with top 10, top 20 and top 50% views.",
+    "lang": "en"
   },
   "hebeimuseum": {
     "routes": {
@@ -119116,6 +119380,61 @@ export default {
         "description": "Use the category ID to retrieve a list of articles, category ID.\\\nFrom the page source of `https://techcrunch.com/category/***`, locate the `{category_id}`\\\nExample:\\\n`html` -> `head` -> `<link rel=\"alternate\" title=\"JSON\" type=\"application/json\" href=\"https://techcrunch.com/wp-json/wp/v2/categories/{category_id}\">`",
         "location": "category.ts",
         "module": () => import('@/routes/techcrunch/category.ts')
+      },
+      "/home/:section?": {
+        "path": "/home/:section?",
+        "name": "Homepage Sections",
+        "url": "techcrunch.com/",
+        "example": "/techcrunch/home/most-popular",
+        "parameters": {
+          "section": {
+            "description": "Homepage section",
+            "default": "top-headlines",
+            "options": [
+              {
+                "value": "top-headlines",
+                "label": "Top Headlines"
+              },
+              {
+                "value": "most-popular",
+                "label": "Most Popular"
+              },
+              {
+                "value": "in-brief",
+                "label": "In Brief"
+              },
+              {
+                "value": "video",
+                "label": "Video"
+              }
+            ]
+          }
+        },
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "techcrunch.com/"
+            ],
+            "target": "/home/top-headlines"
+          }
+        ],
+        "description": "Full-text feeds for the curated sections of the TechCrunch homepage. `top-headlines` is the lead story package at the top of the page, including the Top Headlines list. For the latest posts use `/techcrunch/news`, and for topic sections such as AI or Startups use `/techcrunch/category/:categoryId`.",
+        "location": "home.ts",
+        "module": () => import('@/routes/techcrunch/home.ts')
       },
       "/news": {
         "path": "/news",

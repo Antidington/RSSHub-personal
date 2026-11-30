@@ -999,6 +999,12 @@
   "/snowpeak/us/new-arrivals": [
     "IvanWng97"
   ],
+  "/stackoverflow/": [
+    "Rjnishant530"
+  ],
+  "/stackoverflow/newsletter": [
+    "Rjnishant530"
+  ],
   "/tqyb/sncsyjxh": [
     "Fatpandac"
   ],
@@ -1558,6 +1564,12 @@
   ],
   "/romielf/news/:tagId?": [
     "TonyRL"
+  ],
+  "/ruralindiaonline/articles": [
+    "Rjnishant530"
+  ],
+  "/ruralindiaonline/library/:section?": [
+    "Rjnishant530"
   ],
   "/sctv/programme/:id?/:limit?/:isFull?": [
     "nczitzk"
@@ -2569,6 +2581,9 @@
   ],
   "/allbrightlaw/": [
     "snipersteve"
+  ],
+  "/allenai/blog": [
+    "ljh12138164"
   ],
   "/allpoetry/:order?": [
     "HenryQW"
@@ -4958,6 +4973,9 @@
   ],
   "/hbut/scs/:type": [
     "LandonLi"
+  ],
+  "/hckrnews/:filter?": [
+    "Rjnishant530"
   ],
   "/hebeimuseum/list/:type?": [
     "magazian"
@@ -8359,6 +8377,9 @@
   ],
   "/techcrunch/category/:categoryId": [
     "MilliumOrion"
+  ],
+  "/techcrunch/home/:section?": [
+    "Rjnishant530"
   ],
   "/techcrunch/news": [
     "IvanWng97"

@@ -194,6 +194,7 @@ export type RoutePath =
   | `/aljazeera/:language?/rss`
   | `/aljazeera/:language?/tag/:id`
   | `/allbrightlaw/`
+  | `/allenai/blog`
   | `/allpoetry/:order?`
   | `/ally/rail/:category?/:topic?`
   | `/alpinelinux/pkgs/:name/:routeParams?`
@@ -1644,6 +1645,7 @@ export type RoutePath =
   | `/hbsea/:id`
   | `/hbut/news/:type`
   | `/hbut/scs/:type`
+  | `/hckrnews/:filter?`
   | `/hdu/auto/:type?`
   | `/hdu/cs`
   | `/hdu/cs/pg`
@@ -2997,6 +2999,8 @@ export type RoutePath =
   | `/rule34video/latest`
   | `/rumble/c/:channel/:embed?`
   | `/runyeah/`
+  | `/ruralindiaonline/articles`
+  | `/ruralindiaonline/library/:section?`
   | `/rustcc/jobs`
   | `/rustcc/news`
   | `/ryo.lu/journal/:lang?`
@@ -3276,6 +3280,8 @@ export type RoutePath =
   | `/sspu/jwc/:listId`
   | `/sspu/pe/:id?`
   | `/ssydt/article/:id?`
+  | `/stackoverflow/`
+  | `/stackoverflow/newsletter`
   | `/stanford/hazyresearch/blog`
   | `/startuplatte/:category?`
   | `/stbu/jsjxy`
@@ -3378,6 +3384,7 @@ export type RoutePath =
   | `/tctmd/conference-news`
   | `/teamblind/posts/:channel?`
   | `/techcrunch/category/:categoryId`
+  | `/techcrunch/home/:section?`
   | `/techcrunch/news`
   | `/techflowpost/`
   | `/techflowpost/express`
