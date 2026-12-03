@@ -69148,6 +69148,64 @@ export default {
     "description": "An unofficial, alternative Hacker News interface that lists stories by the day they appeared, with top 10, top 20 and top 50% views.",
     "lang": "en"
   },
+  "hdmuseum": {
+    "routes": {
+      "/news/:type": {
+        "path": "/news/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/hdmuseum/news/notice",
+        "parameters": {
+          "type": "News type, supported values: `notice` (场馆公告), `dynamic` (馆内动态), `finance` (预决算公开)."
+        },
+        "name": "News",
+        "maintainers": [
+          "magazian"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.hdmuseum.cn/about/news/:type"
+            ],
+            "target": "/news/:type"
+          }
+        ],
+        "location": "news.ts",
+        "module": () => import('@/routes/hdmuseum/news.ts')
+      },
+      "/exhibition/:type": {
+        "path": "/exhibition/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/hdmuseum/exhibition/temporary",
+        "parameters": {
+          "type": "Exhibition type, supported values: `permanent` (常设展览), `temporary` (临时展览), `review` (特色展览), `online` (网上展厅)."
+        },
+        "name": "Exhibition",
+        "maintainers": [
+          "magazian"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.hdmuseum.cn/exhibition/:type"
+            ],
+            "target": "/exhibition/:type"
+          }
+        ],
+        "location": "exhibition.tsx",
+        "module": () => import('@/routes/hdmuseum/exhibition.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Handan Museum",
+    "url": "www.hdmuseum.cn",
+    "zh": {
+      "name": "邯郸市博物馆"
+    }
+  },
   "hebeimuseum": {
     "routes": {
       "/list/:type?": {
@@ -127494,6 +127552,42 @@ export default {
     "apiRoutes": {},
     "name": "VICE",
     "url": "vice.com",
+    "lang": "en"
+  },
+  "videogameschronicle": {
+    "routes": {
+      "/latest": {
+        "path": "/latest",
+        "name": "Latest articles",
+        "example": "/videogameschronicle/latest",
+        "url": "www.videogameschronicle.com",
+        "categories": [
+          "game"
+        ],
+        "description": "Full articles from the official feed, including news, guides, reviews, and features.",
+        "zh": {
+          "name": "最新文章",
+          "description": "补全官方订阅中的游戏新闻、攻略、评测和专题正文。"
+        },
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.videogameschronicle.com/",
+              "www.videogameschronicle.com/feed/"
+            ],
+            "target": "/latest"
+          }
+        ],
+        "location": "latest.ts",
+        "module": () => import('@/routes/videogameschronicle/latest.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "VGC (Video Games Chronicle)",
+    "url": "videogameschronicle.com",
     "lang": "en"
   },
   "vimeo": {

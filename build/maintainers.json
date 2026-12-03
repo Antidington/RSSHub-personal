@@ -4980,6 +4980,12 @@
   "/hckrnews/:filter?": [
     "Rjnishant530"
   ],
+  "/hdmuseum/news/:type": [
+    "magazian"
+  ],
+  "/hdmuseum/exhibition/:type": [
+    "magazian"
+  ],
   "/hebeimuseum/list/:type?": [
     "magazian"
   ],
@@ -8963,6 +8969,9 @@
   ],
   "/vice/topic/:topic/:language?": [
     "K33k0"
+  ],
+  "/videogameschronicle/latest": [
+    "ljh12138164"
   ],
   "/vimeo/user/:username/:cat?": [
     "MisteryMonster"

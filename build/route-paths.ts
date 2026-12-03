@@ -1647,6 +1647,8 @@ export type RoutePath =
   | `/hbut/news/:type`
   | `/hbut/scs/:type`
   | `/hckrnews/:filter?`
+  | `/hdmuseum/exhibition/:type`
+  | `/hdmuseum/news/:type`
   | `/hdu/auto/:type?`
   | `/hdu/cs`
   | `/hdu/cs/pg`
@@ -3669,6 +3671,7 @@ export type RoutePath =
   | `/vertikal/latest`
   | `/vgnlab/`
   | `/vice/topic/:topic/:language?`
+  | `/videogameschronicle/latest`
   | `/vimeo/category/:category/:staffpicks?`
   | `/vimeo/channel/:channel`
   | `/vimeo/user/:username/:cat?`
