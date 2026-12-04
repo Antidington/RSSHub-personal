@@ -2936,15 +2936,6 @@
   "/bjwxdxh/:type?": [
     "Misaka13514"
   ],
-  "/bjx/fd/:type": [
-    "hualiong"
-  ],
-  "/bjx/huanbao": [
-    "zsimple"
-  ],
-  "/bjx/gf/:type": [
-    "Sxuet"
-  ],
   "/blizzard/news-cn/:category?": [
     "zhangpeng2k"
   ],
@@ -8438,6 +8429,9 @@
   "/tenant-shop/chintai/:pref?/:type?": [
     "pseudoyu"
   ],
+  "/tencent/hunyuan/research/:lang?": [
+    "ljh12138164"
+  ],
   "/tencent/pvp/newsindex/:type": [
     "Jeason0228",
     "HenryQW"
@@ -10213,6 +10207,15 @@
   ],
   "/bjnews/column/:column": [
     "dzx-dzx"
+  ],
+  "/bjx/fd/:type": [
+    "hualiong"
+  ],
+  "/bjx/huanbao": [
+    "zsimple"
+  ],
+  "/bjx/gf/:type": [
+    "Sxuet"
   ],
   "/bloomberg/authors/:id/:slug/:source?": [
     "josh",
