@@ -840,9 +840,6 @@
   "/bangumi.online/": [
     "devinmugen"
   ],
-  "/battle-training/cups": [
-    "Bfat-6z"
-  ],
   "/bc3ts/post/list/:sort?": [
     "TonyRL"
   ],
@@ -12709,9 +12706,6 @@
   "/zhihu/pin/hotlist": [
     "xyqfer"
   ],
-  "/zhihu/people/pins/:id": [
-    "xyqfer"
-  ],
   "/zhihu/xhu/people/answers/:hexId": [
     "JimenezLi"
   ],
@@ -12753,6 +12747,9 @@
     "nczitzk",
     "pseudoyu",
     "DIYgod"
+  ],
+  "/zhihu/people/pins/:id": [
+    "xyqfer"
   ],
   "/zhihu/posts/:usertype/:id": [
     "whtsky",

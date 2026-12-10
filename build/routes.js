@@ -9978,37 +9978,6 @@ export default {
     "url": "bangumi.online",
     "lang": "ja"
   },
-  "battle-training": {
-    "routes": {
-      "/cups": {
-        "path": "/cups",
-        "name": "Cups",
-        "example": "/battle-training/cups",
-        "categories": [
-          "game"
-        ],
-        "maintainers": [
-          "Bfat-6z"
-        ],
-        "description": "Follow tournament dates, status, and advertised prize pools. Item dates are the official opening times.",
-        "radar": [
-          {
-            "source": [
-              "battle.training/cup",
-              "battle.training/cup/:slug"
-            ],
-            "target": "/cups"
-          }
-        ],
-        "location": "cups.tsx",
-        "module": () => import('@/routes/battle-training/cups.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "battle.training",
-    "url": "battle.training",
-    "lang": "en"
-  },
   "bc3ts": {
     "routes": {
       "/post/list/:sort?": {
@@ -170726,37 +170695,6 @@ export default {
         "location": "pin/hotlist.ts",
         "module": () => import('@/routes/zhihu/pin/hotlist.ts')
       },
-      "/people/pins/:id": {
-        "path": "/people/pins/:id",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/zhihu/people/pins/kan-dan-45",
-        "parameters": {
-          "id": "作者 id，可在用户主页 URL 中找到"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.zhihu.com/people/:id/pins"
-            ]
-          }
-        ],
-        "name": "用户想法",
-        "maintainers": [
-          "xyqfer"
-        ],
-        "location": "pin/people.ts",
-        "module": () => import('@/routes/zhihu/pin/people.ts')
-      },
       "/xhu/people/answers/:hexId": {
         "path": "/xhu/people/answers/:hexId",
         "categories": [
@@ -171137,6 +171075,37 @@ export default {
         "description": "`ZHIHU_COOKIES` 同时包含 `d_c0` 和 `__zse_ck` 时，通过签名请求获取每题前 3 条默认排序的回答，不要求 `z_c0`，无需浏览器。未配置完整 Cookie 或回答请求失败时保留问题摘要。",
         "location": "hot.ts",
         "module": () => import('@/routes/zhihu/hot.ts')
+      },
+      "/people/pins/:id": {
+        "path": "/people/pins/:id",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/zhihu/people/pins/kan-dan-45",
+        "parameters": {
+          "id": "作者 id，可在用户主页 URL 中找到"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.zhihu.com/people/:id/pins"
+            ]
+          }
+        ],
+        "name": "用户想法",
+        "maintainers": [
+          "xyqfer"
+        ],
+        "location": "pin/people.ts",
+        "module": () => import('@/routes/zhihu/pin/people.ts')
       },
       "/posts/:usertype/:id": {
         "path": "/posts/:usertype/:id",

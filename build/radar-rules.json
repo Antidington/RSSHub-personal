@@ -2581,20 +2581,6 @@
       }
     ]
   },
-  "battle.training": {
-    "_name": "battle.training",
-    ".": [
-      {
-        "title": "Cups",
-        "docs": "https://docs.rsshub.app/routes/battle-training",
-        "source": [
-          "/cup",
-          "/cup/:slug"
-        ],
-        "target": "/battle-training/cups"
-      }
-    ]
-  },
   "bc3ts.net": {
     "_name": "爆料公社",
     "web": [
@@ -63315,14 +63301,6 @@
     "_name": "知乎",
     "www": [
       {
-        "title": "用户想法",
-        "docs": "https://docs.rsshub.app/routes/zhihu",
-        "source": [
-          "/people/:id/pins"
-        ],
-        "target": "/zhihu/people/pins/:id"
-      },
-      {
         "title": "xhu - 收藏夹",
         "docs": "https://docs.rsshub.app/routes/zhihu",
         "source": [
@@ -63369,6 +63347,14 @@
           "/people/:id/answers"
         ],
         "target": "/zhihu/people/answers/:id"
+      },
+      {
+        "title": "用户想法",
+        "docs": "https://docs.rsshub.app/routes/zhihu",
+        "source": [
+          "/people/:id/pins"
+        ],
+        "target": "/zhihu/people/pins/:id"
       },
       {
         "title": "用户文章",
