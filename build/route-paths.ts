@@ -1188,6 +1188,7 @@ export type RoutePath =
   | `/fcbayern/news/:language?`
   | `/fda/cdrh/:titleOnly?`
   | `/fediverse/timeline/:account`
+  | `/feedtrade/weekly`
   | `/feng/forum/:id/:type?`
   | `/ff14/global/:lang/:type?`
   | `/ff14/zh/:type?`
@@ -4065,6 +4066,8 @@ export type RoutePath =
   | `/zju/math/:type`
   | `/zju/physics/:type`
   | `/zju/sis/:type`
+  | `/zju/zjumaa/exhibition/:type`
+  | `/zju/zjumaa/notice`
   | `/zjut/:type?`
   | `/zjut/cs/:type`
   | `/zjut/da/:type`

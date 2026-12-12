@@ -22587,6 +22587,19 @@
       }
     ]
   },
+  "feedtrade.com.cn": {
+    "_name": "中国饲料行业信息网",
+    "www": [
+      {
+        "title": "饲料周报",
+        "docs": "https://docs.rsshub.app/routes/feedtrade",
+        "source": [
+          "/module/subscription/web/project/index"
+        ],
+        "target": "/feedtrade/weekly"
+      }
+    ]
+  },
   "sdo.com": {
     "_name": "FINAL FANTASY XIV",
     "ff.web": [
@@ -52438,6 +52451,29 @@
           "/1331/list.htm"
         ],
         "target": "/zjgsu/xszq"
+      }
+    ]
+  },
+  "zju.edu.cn": {
+    "_name": "浙江大学",
+    "zjumaa": [
+      {
+        "title": "展览信息",
+        "docs": "https://docs.rsshub.app/routes/zju",
+        "source": [
+          "/:type/list.htm",
+          "/:type"
+        ],
+        "target": "/zju/zjumaa/exhibition/:type"
+      },
+      {
+        "title": "通知公告",
+        "docs": "https://docs.rsshub.app/routes/zju",
+        "source": [
+          "/71798/list.htm",
+          "/71798"
+        ],
+        "target": "/zju/zjumaa/notice"
       }
     ]
   },
