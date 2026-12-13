@@ -1226,6 +1226,7 @@ export type RoutePath =
   | `/foresightnews/article`
   | `/foresightnews/column/:id`
   | `/foresightnews/news`
+  | `/foreverblog/feeds`
   | `/forklog/news`
   | `/fortnite/news/:options?`
   | `/fortunechina/:category?`
@@ -2427,6 +2428,7 @@ export type RoutePath =
   | `/mymusicsheet/user/sheets/:username/:iso?/:freeOnly?`
   | `/mysql/release/:version?`
   | `/naceweb/blog/:sort?`
+  | `/nahs/jcyj/:category?`
   | `/namoc/zhanlan`
   | `/nanhua/index-research/:category?`
   | `/nanhua/report/:type1/:type2`
