@@ -20254,6 +20254,98 @@ export default {
     "url": "tver.jp",
     "lang": "ja"
   },
+  "unitree": {
+    "routes": {
+      "/news/:lang?": {
+        "path": "/news/:lang?",
+        "name": "News",
+        "url": "www.unitree.com/cn/news",
+        "example": "/unitree/news",
+        "categories": [
+          "new-media"
+        ],
+        "view": 0,
+        "maintainers": [
+          "chaster987"
+        ],
+        "parameters": {
+          "lang": {
+            "description": "Site language edition (`cn` for Chinese, `en` for English).",
+            "default": "cn",
+            "options": [
+              {
+                "value": "cn",
+                "label": "中文 (unitree.com/cn/news)"
+              },
+              {
+                "value": "en",
+                "label": "English (unitree.com/news)"
+              }
+            ]
+          }
+        },
+        "description": "Full-text official news and media coverage from Unitree Robotics (`cn` by default, or `en` for the English edition), supporting the common `limit` parameter.",
+        "zh": {
+          "name": "新闻中心",
+          "parameters": {
+            "lang": {
+              "description": "站点语言版本（默认 `cn` 对应中文站，`en` 对应英文站）。",
+              "default": "cn",
+              "options": [
+                {
+                  "value": "cn",
+                  "label": "中文 (unitree.com/cn/news)"
+                },
+                {
+                  "value": "en",
+                  "label": "English (unitree.com/news)"
+                }
+              ]
+            }
+          },
+          "description": "获取宇树科技官方新闻中心全文内容（默认中文站 `cn`，传入 `en` 可切换至英文站），支持通用 `limit` 参数。"
+        },
+        "radar": [
+          {
+            "title": "News (CN)",
+            "source": [
+              "www.unitree.com/cn/news",
+              "www.unitree.com/cn/news/:id"
+            ],
+            "target": "/news/cn"
+          },
+          {
+            "title": "News (EN)",
+            "source": [
+              "www.unitree.com/news",
+              "www.unitree.com/news/:id"
+            ],
+            "target": "/news/en"
+          }
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "supportRadar": true
+        },
+        "location": "news.ts",
+        "module": () => import('@/routes/unitree/news.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Unitree Robotics",
+    "url": "www.unitree.com",
+    "lang": "zh-CN",
+    "description": "Official news and updates from Unitree Robotics.",
+    "zh": {
+      "name": "宇树科技",
+      "description": "宇树科技官方新闻中心与最新动态。"
+    }
+  },
   "vcb-s": {
     "routes": {
       "/category/:cate": {
@@ -35709,105 +35801,6 @@ export default {
     "url": "anquanke.com",
     "description": "::: tip\n官方提供了混合的主页资讯 RSS: <https://api.anquanke.com/data/v1/rss>\n:::",
     "lang": "zh-CN"
-  },
-  "anthropic": {
-    "routes": {
-      "/engineering": {
-        "path": "/engineering",
-        "categories": [
-          "programming"
-        ],
-        "example": "/anthropic/engineering",
-        "parameters": {},
-        "radar": [
-          {
-            "source": [
-              "www.anthropic.com/engineering",
-              "www.anthropic.com"
-            ]
-          }
-        ],
-        "name": "Engineering",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "url": "www.anthropic.com/engineering",
-        "location": "engineering.ts",
-        "module": () => import('@/routes/anthropic/engineering.ts')
-      },
-      "/news": {
-        "path": "/news",
-        "categories": [
-          "programming"
-        ],
-        "example": "/anthropic/news",
-        "parameters": {},
-        "radar": [
-          {
-            "source": [
-              "www.anthropic.com/news",
-              "www.anthropic.com"
-            ]
-          }
-        ],
-        "name": "News",
-        "maintainers": [
-          "etShaw-zh",
-          "goestav"
-        ],
-        "url": "www.anthropic.com/news",
-        "location": "news.ts",
-        "module": () => import('@/routes/anthropic/news.ts')
-      },
-      "/red": {
-        "path": "/red",
-        "categories": [
-          "programming"
-        ],
-        "example": "/anthropic/red",
-        "radar": [
-          {
-            "source": [
-              "red.anthropic.com"
-            ]
-          }
-        ],
-        "name": "Frontier Red Team",
-        "maintainers": [
-          "shoeper"
-        ],
-        "url": "red.anthropic.com",
-        "location": "red.ts",
-        "module": () => import('@/routes/anthropic/red.ts')
-      },
-      "/research": {
-        "path": "/research",
-        "categories": [
-          "programming"
-        ],
-        "example": "/anthropic/research",
-        "parameters": {},
-        "radar": [
-          {
-            "source": [
-              "www.anthropic.com/research",
-              "www.anthropic.com"
-            ]
-          }
-        ],
-        "name": "Research",
-        "maintainers": [
-          "ttttmr"
-        ],
-        "url": "www.anthropic.com/research",
-        "location": "research.ts",
-        "module": () => import('@/routes/anthropic/research.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Anthropic",
-    "url": "anthropic.com",
-    "lang": "en"
   },
   "anytxt": {
     "routes": {
@@ -138803,6 +138796,106 @@ export default {
     "url": "amd.com",
     "lang": "en"
   },
+  "anthropic": {
+    "routes": {
+      "/engineering": {
+        "path": "/engineering",
+        "categories": [
+          "programming"
+        ],
+        "example": "/anthropic/engineering",
+        "parameters": {},
+        "radar": [
+          {
+            "source": [
+              "www.anthropic.com/engineering",
+              "www.anthropic.com"
+            ]
+          }
+        ],
+        "name": "Engineering",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "www.anthropic.com/engineering",
+        "location": "engineering.ts",
+        "module": () => import('@/routes/anthropic/engineering.ts')
+      },
+      "/news": {
+        "path": "/news",
+        "categories": [
+          "programming"
+        ],
+        "example": "/anthropic/news",
+        "parameters": {},
+        "radar": [
+          {
+            "source": [
+              "www.anthropic.com/news",
+              "www.anthropic.com"
+            ]
+          }
+        ],
+        "name": "News",
+        "maintainers": [
+          "etShaw-zh",
+          "goestav"
+        ],
+        "url": "www.anthropic.com/news",
+        "location": "news.ts",
+        "module": () => import('@/routes/anthropic/news.ts')
+      },
+      "/red": {
+        "path": "/red",
+        "categories": [
+          "programming"
+        ],
+        "example": "/anthropic/red",
+        "radar": [
+          {
+            "source": [
+              "www.anthropic.com/research/team/frontier-red-team",
+              "red.anthropic.com"
+            ]
+          }
+        ],
+        "name": "Frontier Red Team",
+        "maintainers": [
+          "shoeper"
+        ],
+        "url": "www.anthropic.com/research/team/frontier-red-team",
+        "location": "red.ts",
+        "module": () => import('@/routes/anthropic/red.ts')
+      },
+      "/research": {
+        "path": "/research",
+        "categories": [
+          "programming"
+        ],
+        "example": "/anthropic/research",
+        "parameters": {},
+        "radar": [
+          {
+            "source": [
+              "www.anthropic.com/research",
+              "www.anthropic.com"
+            ]
+          }
+        ],
+        "name": "Research",
+        "maintainers": [
+          "ttttmr"
+        ],
+        "url": "www.anthropic.com/research",
+        "location": "research.ts",
+        "module": () => import('@/routes/anthropic/research.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Anthropic",
+    "url": "anthropic.com",
+    "lang": "en"
+  },
   "apnews": {
     "routes": {
       "/sitemap/:route": {
@@ -172608,8 +172701,8 @@ export default {
           "nczitzk"
         ],
         "description": "::: tip\n更多热帖版面参见 [论坛](https://bbs.hupu.com)\n:::",
-        "location": "all.tsx",
-        "module": () => import('@/routes/hupu/all.tsx')
+        "location": "all.ts",
+        "module": () => import('@/routes/hupu/all.ts')
       },
       "/bbs/:id?/:order?": {
         "path": "/bbs/:id?/:order?",
