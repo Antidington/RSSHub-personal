@@ -1357,15 +1357,6 @@
     "bigfei",
     "pseudoyu"
   ],
-  "/jin10/category/:id": [
-    "laampui"
-  ],
-  "/jin10/:important?": [
-    "laampui"
-  ],
-  "/jin10/topic/:id": [
-    "miles170"
-  ],
   "/jingzhengu/news": [
     "TonyRL"
   ],
@@ -7134,6 +7125,9 @@
   "/pingwest/user/:uid/:type?/:option?": [
     "sanmmm"
   ],
+  "/pitchfork/": [
+    "ashi-koki"
+  ],
   "/pixelstech/feed/:topic?": [
     "nczitzk"
   ],
@@ -11636,6 +11630,15 @@
   ],
   "/jike/topic/text/:id": [
     "HenryQW"
+  ],
+  "/jin10/topic/:id": [
+    "miles170"
+  ],
+  "/jin10/category/:id": [
+    "laampui"
+  ],
+  "/jin10/:important?": [
+    "laampui"
   ],
   "/joshwcomeau/latest/:category?": [
     "Rjnishant530"
