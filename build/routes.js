@@ -7636,6 +7636,54 @@ export default {
     "url": "www.agedm.io",
     "lang": "zh-CN"
   },
+  "agenceurope": {
+    "routes": {
+      "/bulletin/:lang?": {
+        "path": "/bulletin/:lang?",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/agenceurope/bulletin",
+        "parameters": {
+          "lang": {
+            "description": "Language, English by default",
+            "options": [
+              {
+                "value": "en",
+                "label": "English"
+              },
+              {
+                "value": "fr",
+                "label": "Français"
+              }
+            ],
+            "default": "en"
+          }
+        },
+        "name": "Europe Daily Bulletin",
+        "maintainers": [
+          "pseudoyu"
+        ],
+        "radar": [
+          {
+            "source": [
+              "agenceurope.eu/:lang/bulletin/recent/page/:page"
+            ],
+            "target": "/bulletin/:lang"
+          }
+        ],
+        "location": "bulletin.ts",
+        "module": () => import('@/routes/agenceurope/bulletin.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Agence Europe",
+    "url": "agenceurope.eu",
+    "categories": [
+      "traditional-media"
+    ],
+    "lang": "en"
+  },
   "agirls": {
     "routes": {
       "/topic_list": {
