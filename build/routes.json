@@ -1031,7 +1031,7 @@
         "maintainers": [
           "TonyRL"
         ],
-        "description": "| 最新线报 | 实测活动 | 优惠券 |\n| -------- | -------- | ------ |\n| 1        | 2        | 3      |",
+        "description": "| 最新线报 | 优惠券 |\n| -------- | ------ |\n| 1        | 3      |",
         "location": "index.ts",
         "module": "() => import('@/routes/0818tuan/index.ts')"
       }
@@ -2667,7 +2667,7 @@
           "nczitzk",
           "fashioncj"
         ],
-        "description": "| 最新资讯频道 | 快讯        | 推荐资讯  | 生活 | 房产   | 职场      | 搜索文章                | 搜索快讯                   |\n| ------------ | ----------- | --------- | ---- | ------ | --------- | ----------------------- | -------------------------- |\n| news         | newsflashes | recommend | life | estate | workplace | search/articles/ 关键词 | search/newsflashes/ 关键词 |",
+        "description": "| 最新资讯频道 | 快讯        | 推荐资讯       | 生活      | 房产        | 职场           | 搜索文章                | 搜索快讯                   |\n| ------------ | ----------- | -------------- | --------- | ----------- | -------------- | ----------------------- | -------------------------- |\n| news         | newsflashes | news/recommend | news/life | news/estate | news/workplace | search/articles/ 关键词 | search/newsflashes/ 关键词 |",
         "location": "index.ts",
         "module": "() => import('@/routes/36kr/index.ts')"
       }
@@ -15048,7 +15048,7 @@
         "maintainers": [
           "xyqfer"
         ],
-        "description": "| 热搜榜   | 小说榜 | 电影榜 | 电视剧榜 | 汽车榜 | 游戏榜 |\n| -------- | ------ | ------ | -------- | ------ | ------ |\n| realtime | novel  | movie  | teleplay | car    | game   |",
+        "description": "| 热搜榜   | 文娱榜            | 民生榜     | 财经榜  | 体育榜 | 国际榜           | 小说榜 | 电影榜 | 电视剧榜 |\n| -------- | ----------------- | ---------- | ------- | ------ | ---------------- | ------ | ------ | -------- |\n| realtime | new_entertainment | livelihood | finance | sports | internation_news | novel  | movie  | teleplay |",
         "location": "top.tsx",
         "module": "() => import('@/routes/baidu/top.tsx')"
       }
@@ -22261,7 +22261,7 @@
         "maintainers": [
           "AlanDecode"
         ],
-        "description": "| 综合新闻 | 信息公告 | 学术文化    | 校园风采 | 科教在线 | 媒体北航 | 专题新闻 | 北航人物 |\n| -------- | -------- | ----------- | -------- | -------- | -------- | -------- | -------- |\n| zhxw     | xxgg_new | xsjwhhd_new | xyfc_new | kjzx_new | mtbh_new | ztxw     | bhrw     |",
+        "description": "| 综合新闻 | 通知公告 | 学术文化    | 校园风采 | 科教在线 | 媒体北航 | 专题新闻 | 北航人物 |\n| -------- | -------- | ----------- | -------- | -------- | -------- | -------- | -------- |\n| zhxw     | tzgg     | xsjwhhd_new | xyfc_new | kjzx_new | mtbh_new | ztxw     | bhrw     |",
         "location": "news/index.ts",
         "module": "() => import('@/routes/buaa/news/index.ts')"
       },
@@ -25778,55 +25778,55 @@
         "maintainers": [
           "nczitzk"
         ],
-        "example": "/ccagm/association-news",
+        "example": "/ccagm/xh-activity/activities-huiyi",
         "parameters": {
           "category": {
-            "description": "分类，默认为 `association-news`，即协会动态，可在对应分类页 URL 中找到",
+            "description": "分类，默认为 `xh-activity/activities-huiyi`，即工作动态，可在对应分类页 URL 中找到",
             "options": [
               {
-                "label": "协会动态",
-                "value": "association-news"
+                "label": "工作动态",
+                "value": "xh-activity/activities-huiyi"
               },
               {
-                "label": "会议活动",
-                "value": "xh-activity/activities-huiyi"
+                "label": "研究报告",
+                "value": "xh-activity/xin-wen-fa-yan-ren"
               },
               {
                 "label": "调研与报告",
                 "value": "xh-activity/bg-yj"
               },
               {
-                "label": "协会党建",
-                "value": "xie-hui-dang-jian"
-              },
-              {
                 "label": "行业新闻",
-                "value": "members-info"
+                "value": "hang-ye-dong-tai/members-info"
               },
               {
                 "label": "行业研究",
-                "value": "bg-yj"
+                "value": "hang-ye-dong-tai/bg-yj"
               },
               {
-                "label": "行业标准",
-                "value": "industry-policy/industry-standard"
-              },
-              {
-                "label": "法律法规",
+                "label": "政策法规",
                 "value": "industry-policy/policies-regulations"
               },
               {
-                "label": "资料下载",
-                "value": "download"
+                "label": "标准指南",
+                "value": "industry-policy/industry-standard"
               },
               {
-                "label": "工作总结与计划",
-                "value": "about-association/gong-zuo-zong-jie-yu-ji-hua"
+                "label": "理论学习",
+                "value": "dang-jian-yin-ling/dang-jian-dong-tai"
+              },
+              {
+                "label": "创新案例",
+                "value": "resource"
+              },
+              {
+                "label": "总结报告",
+                "value": "xin-xi-gong-kai/download"
               }
             ]
           }
         },
-        "description": "::: tip\n订阅 [协会动态](http://www.ccagm.org.cn/association-news)，其源网址为 `http://www.ccagm.org.cn/association-news`，请参考该 URL 指定部分构成参数，此时路由为 [`/ccagm/association-news`](https://rsshub.app/ccagm/association-news)。\n:::\n\n<details>\n  <summary>更多分类</summary>\n\n| 栏目                                                                                         | ID                                                                                                                      |\n| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |\n| [协会动态](http://www.ccagm.org.cn/association-news.html)                                    | [association-news](https://rsshub.app/ccagm/association-news)                                                           |\n| [会议活动](http://www.ccagm.org.cn/xh-activity/activities-huiyi.html)                        | [xh-activity/activities-huiyi](https://rsshub.app/ccagm/xh-activity/activities-huiyi)                                   |\n| [调研与报告](http://www.ccagm.org.cn/xh-activity/bg-yj.html)                                 | [xh-activity/bg-yj](https://rsshub.app/ccagm/xh-activity/bg-yj)                                                         |\n| [协会党建](http://www.ccagm.org.cn/xie-hui-dang-jian.html)                                   | [xie-hui-dang-jian](https://rsshub.app/ccagm/xie-hui-dang-jian)                                                         |\n| [行业新闻](http://www.ccagm.org.cn/members-info.html)                                        | [members-info](https://rsshub.app/ccagm/members-info)                                                                   |\n| [行业研究](http://www.ccagm.org.cn/bg-yj.html)                                               | [bg-yj](https://rsshub.app/ccagm/bg-yj)                                                                                 |\n| [行业标准](http://www.ccagm.org.cn/industry-policy/industry-standard.html)                   | [industry-policy/industry-standard](https://rsshub.app/ccagm/industry-policy/industry-standard)                         |\n| [法律法规](http://www.ccagm.org.cn/industry-policy/policies-regulations.html)                | [industry-policy/policies-regulations](https://rsshub.app/ccagm/industry-policy/policies-regulations)                   |\n| [资料下载](http://www.ccagm.org.cn/download.html)                                            | [download](https://rsshub.app/ccagm/download)                                                                           |\n| [工作总结与计划](http://www.ccagm.org.cn/about-association/gong-zuo-zong-jie-yu-ji-hua.html) | [about-association/gong-zuo-zong-jie-yu-ji-hua](https://rsshub.app/ccagm/about-association/gong-zuo-zong-jie-yu-ji-hua) |\n\n</details>",
+        "description": "::: tip\n订阅 [工作动态](http://www.ccagm.org.cn/xh-activity/activities-huiyi.html)，其源网址为 `http://www.ccagm.org.cn/xh-activity/activities-huiyi.html`，请参考该 URL 指定部分构成参数，此时路由为 [`/ccagm/xh-activity/activities-huiyi`](https://rsshub.app/ccagm/xh-activity/activities-huiyi)。\n:::\n\n<details>\n  <summary>更多分类</summary>\n\n| 栏目                                                                           | ID                                                                                                      |\n| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |\n| [工作动态](http://www.ccagm.org.cn/xh-activity/activities-huiyi.html)          | [xh-activity/activities-huiyi](https://rsshub.app/ccagm/xh-activity/activities-huiyi)                   |\n| [研究报告](http://www.ccagm.org.cn/xh-activity/xin-wen-fa-yan-ren.html)        | [xh-activity/xin-wen-fa-yan-ren](https://rsshub.app/ccagm/xh-activity/xin-wen-fa-yan-ren)               |\n| [调研与报告](http://www.ccagm.org.cn/xh-activity/bg-yj.html)                   | [xh-activity/bg-yj](https://rsshub.app/ccagm/xh-activity/bg-yj)                                         |\n| [行业新闻](http://www.ccagm.org.cn/hang-ye-dong-tai/members-info.html)         | [hang-ye-dong-tai/members-info](https://rsshub.app/ccagm/hang-ye-dong-tai/members-info)                 |\n| [行业研究](http://www.ccagm.org.cn/hang-ye-dong-tai/bg-yj.html)                | [hang-ye-dong-tai/bg-yj](https://rsshub.app/ccagm/hang-ye-dong-tai/bg-yj)                               |\n| [政策法规](http://www.ccagm.org.cn/industry-policy/policies-regulations.html)  | [industry-policy/policies-regulations](https://rsshub.app/ccagm/industry-policy/policies-regulations)   |\n| [标准指南](http://www.ccagm.org.cn/industry-policy/industry-standard.html)     | [industry-policy/industry-standard](https://rsshub.app/ccagm/industry-policy/industry-standard)         |\n| [理论学习](http://www.ccagm.org.cn/dang-jian-yin-ling/dang-jian-dong-tai.html) | [dang-jian-yin-ling/dang-jian-dong-tai](https://rsshub.app/ccagm/dang-jian-yin-ling/dang-jian-dong-tai) |\n| [创新案例](http://www.ccagm.org.cn/resource.html)                              | [resource](https://rsshub.app/ccagm/resource)                                                           |\n| [总结报告](http://www.ccagm.org.cn/xin-xi-gong-kai/download.html)              | [xin-xi-gong-kai/download](https://rsshub.app/ccagm/xin-xi-gong-kai/download)                           |\n\n</details>",
         "categories": [
           "new-media"
         ],
@@ -25844,23 +25844,23 @@
             "source": [
               "www.ccagm.org.cn/"
             ],
-            "target": "/association-news"
+            "target": "/xh-activity/activities-huiyi"
           },
           {
-            "title": "协会动态",
-            "source": [
-              "www.ccagm.org.cn/association-news",
-              "www.ccagm.org.cn/association-news.html"
-            ],
-            "target": "/association-news"
-          },
-          {
-            "title": "会议活动",
+            "title": "工作动态",
             "source": [
               "www.ccagm.org.cn/xh-activity/activities-huiyi",
               "www.ccagm.org.cn/xh-activity/activities-huiyi.html"
             ],
             "target": "/xh-activity/activities-huiyi"
+          },
+          {
+            "title": "研究报告",
+            "source": [
+              "www.ccagm.org.cn/xh-activity/xin-wen-fa-yan-ren",
+              "www.ccagm.org.cn/xh-activity/xin-wen-fa-yan-ren.html"
+            ],
+            "target": "/xh-activity/xin-wen-fa-yan-ren"
           },
           {
             "title": "调研与报告",
@@ -25871,39 +25871,23 @@
             "target": "/xh-activity/bg-yj"
           },
           {
-            "title": "协会党建",
-            "source": [
-              "www.ccagm.org.cn/xie-hui-dang-jian",
-              "www.ccagm.org.cn/xie-hui-dang-jian.html"
-            ],
-            "target": "/xie-hui-dang-jian"
-          },
-          {
             "title": "行业新闻",
             "source": [
-              "www.ccagm.org.cn/members-info",
-              "www.ccagm.org.cn/members-info.html"
+              "www.ccagm.org.cn/hang-ye-dong-tai/members-info",
+              "www.ccagm.org.cn/hang-ye-dong-tai/members-info.html"
             ],
-            "target": "/members-info"
+            "target": "/hang-ye-dong-tai/members-info"
           },
           {
             "title": "行业研究",
             "source": [
-              "www.ccagm.org.cn/bg-yj",
-              "www.ccagm.org.cn/bg-yj.html"
+              "www.ccagm.org.cn/hang-ye-dong-tai/bg-yj",
+              "www.ccagm.org.cn/hang-ye-dong-tai/bg-yj.html"
             ],
-            "target": "/bg-yj"
+            "target": "/hang-ye-dong-tai/bg-yj"
           },
           {
-            "title": "行业标准",
-            "source": [
-              "www.ccagm.org.cn/industry-policy/industry-standard",
-              "www.ccagm.org.cn/industry-policy/industry-standard.html"
-            ],
-            "target": "/industry-policy/industry-standard"
-          },
-          {
-            "title": "法律法规",
+            "title": "政策法规",
             "source": [
               "www.ccagm.org.cn/industry-policy/policies-regulations",
               "www.ccagm.org.cn/industry-policy/policies-regulations.html"
@@ -25911,20 +25895,36 @@
             "target": "/industry-policy/policies-regulations"
           },
           {
-            "title": "资料下载",
+            "title": "标准指南",
             "source": [
-              "www.ccagm.org.cn/download",
-              "www.ccagm.org.cn/download.html"
+              "www.ccagm.org.cn/industry-policy/industry-standard",
+              "www.ccagm.org.cn/industry-policy/industry-standard.html"
             ],
-            "target": "/download"
+            "target": "/industry-policy/industry-standard"
           },
           {
-            "title": "工作总结与计划",
+            "title": "理论学习",
             "source": [
-              "www.ccagm.org.cn/about-association/gong-zuo-zong-jie-yu-ji-hua",
-              "www.ccagm.org.cn/about-association/gong-zuo-zong-jie-yu-ji-hua.html"
+              "www.ccagm.org.cn/dang-jian-yin-ling/dang-jian-dong-tai",
+              "www.ccagm.org.cn/dang-jian-yin-ling/dang-jian-dong-tai.html"
             ],
-            "target": "/about-association/gong-zuo-zong-jie-yu-ji-hua"
+            "target": "/dang-jian-yin-ling/dang-jian-dong-tai"
+          },
+          {
+            "title": "创新案例",
+            "source": [
+              "www.ccagm.org.cn/resource",
+              "www.ccagm.org.cn/resource.html"
+            ],
+            "target": "/resource"
+          },
+          {
+            "title": "总结报告",
+            "source": [
+              "www.ccagm.org.cn/xin-xi-gong-kai/download",
+              "www.ccagm.org.cn/xin-xi-gong-kai/download.html"
+            ],
+            "target": "/xin-xi-gong-kai/download"
           }
         ],
         "view": 0,
@@ -37175,7 +37175,7 @@
         "maintainers": [
           "Doradx"
         ],
-        "description": "| 学院新闻 | 通知公告 | 党建新闻 | 学术动态 | 本科生培养 | 研究生教育 |\n| -------- | -------- | -------- | -------- | ---------- | ---------- |\n| xyxw     | tzgg     | djxw     | xsdt     | bkspy      | yjsjy      |",
+        "description": "| 学院新闻 | 通知公告 | 党建工作 | 学术动态 | 本科生培养 | 研究生培养 |\n| -------- | -------- | -------- | -------- | ---------- | ---------- |\n| xyxw     | tzgg     | djxw     | xsdt     | bkspy      | yjsjy      |",
         "location": "gcxy.ts",
         "module": "() => import('@/routes/cug/gcxy.ts')"
       },
@@ -43831,7 +43831,7 @@
         "maintainers": [
           "HendricksZheng"
         ],
-        "description": "| 头条 | 深度 | 闲情 | D 站 | 中超 | 国际 | 英超 | 西甲 | 意甲 | 德甲 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| 1    | 55   | 37   | 219  | 56   | 120  | 3    | 5    | 4    | 6    |",
+        "description": "| 头条 | 深度 | 闲情 | 中超 | 国际 | 英超 | 西甲 | 意甲 | 德甲 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| 1    | 55   | 37   | 56   | 120  | 3    | 5    | 4    | 6    |",
         "location": "top-news.ts",
         "module": "() => import('@/routes/dongqiudi/top-news.ts')"
       }
@@ -44486,7 +44486,7 @@
           "5upernova-heng",
           "honue"
         ],
-        "description": "| 榜单 / 集合        | 路由                       |\n| ------------------ | -------------------------- |\n| 实时热门书影音     | subject_real_time_hotest   |\n| 影院热映           | movie_showing              |\n| 实时热门电影       | movie_real_time_hotest     |\n| 实时热门电视       | tv_real_time_hotest        |\n| 一周口碑电影榜     | movie_weekly_best          |\n| 华语口碑剧集榜     | tv_chinese_best_weekly     |\n| 全球口碑剧集榜     | tv_global_best_weekly      |\n| 国内口碑综艺榜     | show_chinese_best_weekly   |\n| 国外口碑综艺榜     | show_global_best_weekly    |\n| 热播新剧国产剧     | tv_domestic                |\n| 热播新剧欧美剧     | tv_american                |\n| 热播新剧日剧       | tv_japanese                |\n| 热播新剧韩剧       | tv_korean                  |\n| 热播新剧动画       | tv_animation               |\n| 虚构类小说热门榜   | book_fiction_hot_weekly    |\n| 非虚构类小说热门榜 | book_nonfiction_hot_weekly |\n| 热门单曲榜         | music_single               |\n| 华语新碟榜         | music_chinese              |\n| ...                | ...                        |\n\n| 额外参数 | 含义                   | 接受的值 | 默认值 |\n| -------- | ---------------------- | -------- | ------ |\n| playable | 仅看有可播放片源的影片 | 0/1      | 0      |\n| score    | 筛选评分               | 0.0-10.0 | 0      |\n\n用例：`/douban/list/tv_korean/playable=1&score=8`\n\n> 上面的榜单 / 集合并没有列举完整。\n>\n> 如何找到榜单对应的路由参数：\n> 在豆瓣手机 APP 中，对应地榜单页面右上角，点击分享链接。链接路径 `subject_collection` 后的路径就是路由参数 `type`。\n> 如：小说热门榜的分享链接为：`https://m.douban.com/subject_collection/ECDIHUN4A`，其对应本 RSS 路由的 `type` 为 `ECDIHUN4A`，对应的订阅链接路由：[`/douban/list/ECDIHUN4A`](https://rsshub.app/douban/list/ECDIHUN4A)",
+        "description": "| 榜单 / 集合            | 路由                     |\n| ---------------------- | ------------------------ |\n| 实时热门书影音         | subject_real_time_hotest |\n| 影院热映               | movie_showing            |\n| 实时热门电影           | movie_real_time_hotest   |\n| 实时热门电视           | tv_real_time_hotest      |\n| 一周口碑电影榜         | movie_weekly_best        |\n| 华语口碑剧集榜         | tv_chinese_best_weekly   |\n| 全球口碑剧集榜         | tv_global_best_weekly    |\n| 国内口碑综艺榜         | show_chinese_best_weekly |\n| 国外口碑综艺榜         | show_global_best_weekly  |\n| 热播新剧国产剧         | tv_domestic              |\n| 热播新剧欧美剧         | tv_american              |\n| 热播新剧日剧           | tv_japanese              |\n| 热播新剧韩剧           | tv_korean                |\n| 热播新剧动画           | tv_animation             |\n| 最受关注的虚构类图书   | book_fiction             |\n| 最受关注的非虚构类图书 | book_nonfiction          |\n| 每月热门图书榜         | book_hot_monthly         |\n| 热门单曲榜             | music_single             |\n| 华语新碟榜             | music_chinese            |\n| ...                    | ...                      |\n\n| 额外参数 | 含义                   | 接受的值 | 默认值 |\n| -------- | ---------------------- | -------- | ------ |\n| playable | 仅看有可播放片源的影片 | 0/1      | 0      |\n| score    | 筛选评分               | 0.0-10.0 | 0      |\n\n用例：`/douban/list/tv_korean/playable=1&score=8`\n\n> 上面的榜单 / 集合并没有列举完整。\n>\n> 如何找到榜单对应的路由参数：\n> 在豆瓣手机 APP 中，对应地榜单页面右上角，点击分享链接。链接路径 `subject_collection` 后的路径就是路由参数 `type`。\n> 如：豆瓣科幻小说 Top100 的分享链接为：`https://m.douban.com/subject_collection/ECPU5ODVQ`，其对应本 RSS 路由的 `type` 为 `ECPU5ODVQ`，对应的订阅链接路由：[`/douban/list/ECPU5ODVQ`](https://rsshub.app/douban/list/ECPU5ODVQ)",
         "location": "other/list.ts",
         "module": "() => import('@/routes/douban/other/list.ts')"
       },
@@ -75363,7 +75363,7 @@
         ],
         "example": "/hotukdeals/hot",
         "parameters": {
-          "type": "should be one of highlights, hot, new, discussed"
+          "type": "should be one of highlights, hot, new"
         },
         "features": {
           "requireConfig": false,
@@ -76812,7 +76812,7 @@
           "yuxinliu-alex"
         ],
         "url": "huanqiu.com/",
-        "description": "| 国内新闻 | 国际新闻 | 军事 | 台海   | 评论    |\n| -------- | -------- | ---- | ------ | ------- |\n| china    | world    | mil  | taiwai | opinion |",
+        "description": "| 国内新闻 | 国际新闻 | 军事 | 台海   | 评论    |\n| -------- | -------- | ---- | ------ | ------- |\n| china    | world    | mil  | taiwan | opinion |",
         "location": "index.ts",
         "module": "() => import('@/routes/huanqiu/index.ts')"
       }
@@ -78162,7 +78162,7 @@
         "maintainers": [
           "budui"
         ],
-        "description": "| 最新 | 党政 | 科研 | 本科生 | 研究生 | 学工思政 | 离退休 |\n| ---- | ---- | ---- | ------ | ------ | -------- | ------ |\n|      | dz   | ky   | bk     | yjs    | xgsz     | litui  |",
+        "description": "| 最新 | 党政 | 科研 | 本科生 | 研究生 | 学工思政 | 离退休 |\n| ---- | ---- | ---- | ------ | ------ | -------- | ------ |\n|      | dz   | ky   | bks    | yjs    | xgsz     | litui  |",
         "location": "aia/notice.ts",
         "module": "() => import('@/routes/hust/aia/notice.ts')"
       },
@@ -78190,7 +78190,7 @@
         "maintainers": [
           "budui"
         ],
-        "description": "| 最新 | 党政 | 科研 | 本科生 | 研究生 | 学工思政 | 离退休 |\n| ---- | ---- | ---- | ------ | ------ | -------- | ------ |\n|      | dz   | ky   | bk     | yjs    | xgsz     | litui  |",
+        "description": "| 最新 | 党政 | 科研 | 本科生 | 研究生 | 学工思政 | 离退休 |\n| ---- | ---- | ---- | ------ | ------ | -------- | ------ |\n|      | dz   | ky   | bks    | yjs    | xgsz     | litui  |",
         "location": "aia/notice.ts",
         "module": "() => import('@/routes/hust/aia/notice.ts')"
       },
@@ -84175,7 +84175,7 @@
         "maintainers": [
           "miles170"
         ],
-        "description": "| 新聞 | AI       | Cloud | DevOps | 資安     |\n| ---- | -------- | ----- | ------ | -------- |\n| news | big-data | cloud | devops | security |",
+        "description": "| 新聞 | AI | Cloud | DevOps | 資安     |\n| ---- | -- | ----- | ------ | -------- |\n| news | ai | cloud | devops | security |",
         "location": "tw/feeds.ts",
         "module": "() => import('@/routes/ithome/tw/feeds.ts')"
       },
@@ -110205,7 +110205,7 @@
         "maintainers": [
           "JeasonLau"
         ],
-        "description": "| 种类名   | 参数 |\n| -------- | ---- |\n| 东大要闻 | ddyw |\n| 媒体东大 | mtdd |\n| 通知公告 | tzgg |\n| 新闻纵横 | xwzh |\n| 人才培养 | rcpy |\n| 学术科研 | xsky |\n| 英文新闻 | 217  |\n| 招生就业 | zsjy |\n| 考研出国 | kycg |\n| 校园文学 | xywx |\n| 校友风采 | xyfc |\n| 时事热点 | ssrd |\n| 教育前沿 | jyqy |\n| 文化体育 | whty |\n| 最新科技 | zxkj |",
+        "description": "| 种类名   | 参数     |\n| -------- | -------- |\n| 东大要闻 | ddyw     |\n| 媒体东大 | mtdd     |\n| 通知公告 | tzgg     |\n| 综合新闻 | zhxw     |\n| 人才培养 | rcpy     |\n| 一线动态 | yxdt     |\n| 讲述东大 | jsdd     |\n| 图说东大 | tsdd     |\n| 校园看点 | xykd     |\n| 融媒东大 | rmdd     |\n| 微视点   | wsd      |\n| Focus    | Focus    |\n| Media    | Media    |\n| Research | Research |",
         "location": "news.ts",
         "module": "() => import('@/routes/neu/news.ts')"
       },
@@ -115605,7 +115605,7 @@
         "categories": [
           "university"
         ],
-        "example": "/nuist/sese/tzgg1",
+        "example": "/nuist/sese/tzgg",
         "parameters": {
           "category": "默认为通知公告"
         },
@@ -115621,7 +115621,7 @@
         "maintainers": [
           "gylidian"
         ],
-        "description": "| 通知公告 | 新闻快讯 | 学术动态 | 学生工作 | 研究生教育 | 本科教育 |\n| -------- | -------- | -------- | -------- | ---------- | -------- |\n| tzgg1    | xwkx     | xsdt1    | xsgz1    | yjsjy1     | bkjy1    |",
+        "description": "| 通知公告 | 学院动态 | 学术动态 | 学生工作 | 研究生教育 | 本科生教育 |\n| -------- | -------- | -------- | -------- | ---------- | ---------- |\n| tzgg     | xydt     | xsdt     | xsgz     | yjsjy      | bksjy      |",
         "location": "sese.ts",
         "module": "() => import('@/routes/nuist/sese.ts')"
       },
@@ -115661,11 +115661,11 @@
         "categories": [
           "university"
         ],
-        "example": "/nuist/yjs/index/tzgg",
+        "example": "/nuist/yjs/index/xwdt",
         "parameters": {
-          "path": "默认为通知公告"
+          "path": "默认为新闻动态"
         },
-        "description": "路径字段处填写的是对应南京信息工程大学研究生院学科建设处分类页网址中介于 **<https://yjs.nuist.edu.cn/>** 和 **.htm** 中间的一段。\n\n如 [南京信息工程大学研究生院学科建设处工作动态](https://yjs.nuist.edu.cn/index/gzdt.htm) 的网址为 <https://yjs.nuist.edu.cn/index/gzdt.htm，其中介于> **<https://yjs.nuist.edu.cn/>** 和 **.htm** 中间的一段为 `index/gzdt`。可以得到路由为 [`/nuist/yjs/index/gzdt`](https://rsshub.app/nuist/yjs/index/gzdt)\n\n以下为部分分类：\n\n| 工作动态   | 通知公告   | 招生工作  | 培养与学位 | 学生工作   |\n| ---------- | ---------- | --------- | ---------- | ---------- |\n| index/gzdt | index/tzgg | zsgz/sszs | xwgz/xwtz  | xsgz1/xzfc |",
+        "description": "路径字段处填写的是对应南京信息工程大学研究生院学科建设处分类页网址中介于 **<https://yjs.nuist.edu.cn/>** 和 **.htm** 中间的一段。\n\n如 [南京信息工程大学研究生院新闻动态](https://yjs.nuist.edu.cn/index/xwdt.htm) 的网址为 <https://yjs.nuist.edu.cn/index/xwdt.htm>，其中介于 **<https://yjs.nuist.edu.cn/>** 和 **.htm** 中间的一段为 `index/xwdt`。可以得到路由为 [`/nuist/yjs/index/xwdt`](https://rsshub.app/nuist/yjs/index/xwdt)\n\n以下为部分分类：\n\n| 新闻动态   | 培养通知 | 学位通知 | 教管通知  | 就业通知 |\n| ---------- | -------- | -------- | --------- | -------- |\n| index/xwdt | py1/pytz | xw1/xwtz | jygl/jgtz | jy1/jytz |",
         "name": "研究生院学科建设处",
         "maintainers": [
           "gylidian",
@@ -115806,7 +115806,7 @@
         "categories": [
           "university"
         ],
-        "example": "/nwafu/lib",
+        "example": "/nwafu/jiaowu",
         "parameters": {
           "type": "默认为 `jiaowu`"
         },
@@ -115822,7 +115822,7 @@
         "maintainers": [
           "karinido"
         ],
-        "description": "通知类别\n\n| 图书馆 | 共青团团委 | 信工学院 | 后勤管理处 | 计划财务处 | 教务处 | 新闻网 | 信息化管理处 | 研究生院 | 农业科学院 | 机械与电子工程学院 | 学术活动 | 生命科学学院 |\n| ------ | ---------- | -------- | ---------- | ---------- | ------ | ------ | ------------ | -------- | ---------- | ------------------ | -------- | ------------ |\n| lib    | youth      | cie      | gs         | jcc        | jiaowu | news   | nic          | yjshy    | nxy        | cmee               | xshd     | sm           |",
+        "description": "通知类别\n\n| 共青团团委 | 信工学院 | 后勤管理处 | 计划财务处 | 教务处 | 新闻网 | 信息化管理处 | 研究生院 | 农学院 | 机械与电子工程学院 | 学术活动 | 生命科学学院 |\n| ---------- | -------- | ---------- | ---------- | ------ | ------ | ------------ | -------- | ------ | ------------------ | -------- | ------------ |\n| youth      | cie      | gs         | jcc        | jiaowu | news   | nic          | yjshy    | nxy    | cmee               | xshd     | sm           |",
         "location": "all.ts",
         "module": "() => import('@/routes/nwafu/all.ts')"
       }
@@ -149340,18 +149340,28 @@
         "radar": [
           {
             "source": [
-              "listing.szse.cn/projectdynamic/1/index.html",
-              "listing.szse.cn/projectdynamic/2/index.html",
-              "listing.szse.cn/projectdynamic/3/index.html",
-              "listing.szse.cn/"
-            ]
+              "www.szse.cn/listing/projectdynamic/ipo/index.html"
+            ],
+            "target": "/projectdynamic/1"
+          },
+          {
+            "source": [
+              "www.szse.cn/listing/projectdynamic/refinance/index.html"
+            ],
+            "target": "/projectdynamic/2"
+          },
+          {
+            "source": [
+              "www.szse.cn/listing/projectdynamic/reproperty/index.html"
+            ],
+            "target": "/projectdynamic/3"
           }
         ],
         "name": "创业板项目动态",
         "maintainers": [
           "nczitzk"
         ],
-        "url": "listing.szse.cn/projectdynamic/1/index.html",
+        "url": "www.szse.cn/listing/projectdynamic/ipo/index.html",
         "description": "类型\n\n| IPO | 再融资 | 重大资产重组 |\n| --- | ------ | ------------ |\n| 1   | 2      | 3            |\n\n阶段\n\n| 全部 | 受理 | 问询 | 上市委会议 |\n| ---- | ---- | ---- | ---------- |\n| 0    | 10   | 20   | 30         |\n\n| 提交注册 | 注册结果 | 中止 | 终止 |\n| -------- | -------- | ---- | ---- |\n| 35       | 40       | 50   | 60   |\n\n状态\n\n| 全部 | 新受理 | 已问询 | 通过 | 未通过 |\n| ---- | ------ | ------ | ---- | ------ |\n| 0    | 20     | 30     | 45   | 44     |\n\n| 暂缓审议 | 复审通过 | 复审不通过 | 提交注册 |\n| -------- | -------- | ---------- | -------- |\n| 46       | 56       | 54         | 60       |\n\n| 注册生效 | 不予注册 | 补充审核 | 终止注册 |\n| -------- | -------- | -------- | -------- |\n| 70       | 74       | 78       | 76       |\n\n| 中止 | 审核不通过 | 撤回 |\n| ---- | ---------- | ---- |\n| 80   | 90         | 95   |",
         "location": "projectdynamic.tsx",
         "module": "() => import('@/routes/szse/projectdynamic.tsx')"
@@ -153339,7 +153349,7 @@
         ],
         "example": "/thecover/channel/3560",
         "parameters": {
-          "id": "对应id,可在频道链接中获取，默认为3892"
+          "id": "对应id,可在频道链接中获取，默认为1"
         },
         "features": {
           "requireConfig": false,
@@ -153353,7 +153363,7 @@
         "maintainers": [
           "yuxinliu-alex"
         ],
-        "description": "| 天下 | 四川 | 辟谣 | 国际 | 云招考 | 30 秒 | 拍客 | 体育 | 国内 | 帮扶铁军 | 文娱 | 宽窄 | 商业 | 千面 | 封面号 |\n| ---- | ---- | ---- | ---- | ------ | ----- | ---- | ---- | ---- | -------- | ---- | ---- | ---- | ---- | ------ |\n| 3892 | 3560 | 3909 | 3686 | 11     | 3902  | 3889 | 3689 | 1    | 4002     | 12   | 46   | 4    | 21   | 17     |",
+        "description": "| 国内 | 国际 | 四川 | 财经 | 新经济 | 文娱 | 体育 | 教育 | 健康 | 生活 | 真相 | 绵阳科技城 | 封面视频 |\n| ---- | ---- | ---- | ---- | ------ | ---- | ---- | ---- | ---- | ---- | ---- | ---------- | -------- |\n| 1    | 3686 | 3560 | 53   | 4      | 12   | 3689 | 3898 | 56   | 4095 | 3909 | 4015       | 4090     |",
         "location": "channel.ts",
         "module": "() => import('@/routes/thecover/channel.ts')"
       }
@@ -154181,7 +154191,7 @@
           "nczitzk",
           "bigfei"
         ],
-        "description": "| 频道 ID | 频道名 |\n| ------- | ------ |\n| 26916   | 视频   |\n| 108856  | 战疫   |\n| 25950   | 时事   |\n| 25951   | 财经   |\n| 36079   | 澎湃号 |\n| 119908  | 科技   |\n| 25952   | 思想   |\n| 119489  | 智库   |\n| 25953   | 生活   |\n| 26161   | 问吧   |\n| 122908  | 国际   |\n| -21     | 体育   |\n| -24     | 评论   |",
+        "description": "| 频道 ID | 频道名 |\n| ------- | ------ |\n| 26916   | 视频   |\n| 25950   | 时事   |\n| 25951   | 财经   |\n| 36079   | 湃客   |\n| 119908  | 科技   |\n| 25952   | 思想   |\n| 119489  | 智库   |\n| 25953   | 生活   |\n| 122908  | 国际   |\n| -21     | 体育   |\n| -24     | 评论   |",
         "location": "channel.ts",
         "module": "() => import('@/routes/thepaper/channel.ts')"
       },
@@ -174390,7 +174400,7 @@
         "maintainers": [
           "nczitzk"
         ],
-        "description": "查看 **精选** 分类下的全部内容，其他参数选择默认，可直接使用路由 [`/zcool/discover/0`](https://rsshub.app/zcool/discover/0)\n\n查看 **精选** 分类下的 **运营设计** 子分类全部内容，其他参数选择默认，可直接使用路由 [`/zcool/discover/0/617`](https://rsshub.app/zcool/discover/0/617)\n\n在 **精选** 分类下的 **运营设计** 子分类全部内容基础上，筛选出有 **视频**，可直接使用路由 [`/zcool/discover/0/617/1`](https://rsshub.app/zcool/discover/0/617/1)\n\n在 **精选** 分类下的 **运营设计** 子分类全部内容基础上，筛选出有 **视频**，且城市选择 **北京**，可直接使用路由 [`/zcool/discover/0/617/1/北京`](https://rsshub.app/zcool/discover/0/617/1/北京)\n\n::: tip\n下方仅提供 **分类及其子分类** 参数的代码。**学校** 参数的代码可以在 [站酷发现页](https://www.zcool.com.cn/discover) 中选择跳转后，从浏览器地址栏中找到。\n:::\n\n分类 cate\n\n| 精选 | 平面 | 插画 | UI | 网页 | 摄影 | 三维 | 影视 | 空间 | 工业 / 产品 | 动漫 | 纯艺术 | 手工艺 | 服装 | 其他 |\n| ---- | ---- | ---- | -- | ---- | ---- | ---- | ---- | ---- | ----------- | ---- | ------ | ------ | ---- | ---- |\n| 0    | 8    | 1    | 17 | 607  | 33   | 24   | 610  | 609  | 499         | 608  | 612    | 611    | 613  | 44   |\n\n子分类 subCate\n\n精选 0\n\n| 运营设计 | 包装 | 动画 / 影视 | 人像摄影 | 商业插画 | 电商 | APP 界面 | 艺术插画 | 家装设计 | 海报 | 文章   |\n| -------- | ---- | ----------- | -------- | -------- | ---- | -------- | -------- | -------- | ---- | ------ |\n| 617      | 9    | 30          | 34       | 2        | 616  | 757      | 292      | 637      | 10   | 809824 |\n\n平面 8\n\n| 包装 | 海报 | 品牌 | IP 形象 | 字体 / 字形 | Logo | 书籍 / 画册 | 宣传物料 | 图案 | 信息图表 | PPT/Keynote | 其他平面 | 文章 |\n| ---- | ---- | ---- | ------- | ----------- | ---- | ----------- | -------- | ---- | -------- | ----------- | -------- | ---- |\n| 9    | 10   | 15   | 779     | 14          | 13   | 12          | 534      | 624  | 625      | 626         | 11       | 809  |\n\n插画 1\n\n| 商业插画 | 概念设定 | 游戏原画 | 绘本 | 儿童插画 | 艺术插画 | 创作习作 | 新锐潮流插画 | 像素画 | 文章 |\n| -------- | -------- | -------- | ---- | -------- | -------- | -------- | ------------ | ------ | ---- |\n| 2        | 5        | 685      | 631  | 684      | 292      | 7        | 3            | 4      | 819  |\n\nUI 17\n\n| APP 界面 | 游戏 UI | 软件界面 | 图标 | 主题 / 皮肤 | 交互 / UE | 动效设计 | 闪屏 / 壁纸 | 其他 UI | 文章 |\n| -------- | ------- | -------- | ---- | ----------- | --------- | -------- | ----------- | ------- | ---- |\n| 757      | 692     | 621      | 20   | 19          | 623       | 797      | 21          | 23      | 822  |\n\n网页 607\n\n| 电商 | 企业官网 | 游戏 / 娱乐 | 运营设计 | 移动端网页 | 门户网站 | 个人网站 | 其他网页 | 文章 |\n| ---- | -------- | ----------- | -------- | ---------- | -------- | -------- | -------- | ---- |\n| 616  | 614      | 693         | 617      | 777        | 615      | 618      | 620      | 823  |\n\n摄影 33\n\n| 人像摄影 | 风光摄影 | 人文 / 纪实摄影 | 美食摄影 | 产品摄影 | 环境 / 建筑摄影 | 时尚 / 艺术摄影 | 修图 / 后期 | 宠物摄影 | 婚礼摄影 | 其他摄影 | 文章 |\n| -------- | -------- | --------------- | -------- | -------- | --------------- | --------------- | ----------- | -------- | -------- | -------- | ---- |\n| 34       | 35       | 36              | 825      | 686      | 38              | 800             | 687         | 40       | 808      | 43       | 810  |\n\n三维 24\n\n| 动画 / 影视 | 机械 / 交通 | 人物 / 生物 | 产品 | 场景 | 建筑 / 空间 | 其他三维 | 文章 |\n| ----------- | ----------- | ----------- | ---- | ---- | ----------- | -------- | ---- |\n| 30          | 25          | 27          | 807  | 26   | 29          | 32       | 818  |\n\n影视 610\n\n| 短片 | Motion Graphic | 宣传片 | 影视后期 | 栏目片头 | MV  | 设定 / 分镜 | 其他影视 | 文章 |\n| ---- | -------------- | ------ | -------- | -------- | --- | ----------- | -------- | ---- |\n| 645  | 649            | 804    | 646      | 647      | 644 | 650         | 651      | 817  |\n\n空间 609\n\n| 家装设计 | 酒店餐饮设计 | 商业空间设计 | 建筑设计 | 舞台美术 | 展陈设计 | 景观设计 | 其他空间 | 文章 |\n| -------- | ------------ | ------------ | -------- | -------- | -------- | -------- | -------- | ---- |\n| 637      | 811          | 641          | 636      | 638      | 639      | 640      | 642      | 812  |\n\n工业 / 产品 499\n\n| 生活用品 | 电子产品 | 交通工具 | 工业用品 / 机械 | 人机交互 | 玩具 | 其他工业 / 产品 | 文章 |\n| -------- | -------- | -------- | --------------- | -------- | ---- | --------------- | ---- |\n| 508      | 506      | 509      | 511             | 510      | 689  | 514             | 813  |\n\n动漫 608\n\n| 短篇 / 格漫 | 中 / 长篇漫画 | 网络表情 | 单幅漫画 | 动画片 | 其他动漫 | 文章 |\n| ----------- | ------------- | -------- | -------- | ------ | -------- | ---- |\n| 628         | 629           | 632      | 627      | 633    | 635      | 820  |\n\n纯艺术 612\n\n| 绘画 | 雕塑 | 书法 | 实验艺术 | 文章 |\n| ---- | ---- | ---- | -------- | ---- |\n| 659  | 662  | 668  | 657      | 821  |\n\n手工艺 611\n\n| 工艺品设计 | 手办 / 模玩 | 首饰设计 | 其他手工艺 | 文章 |\n| ---------- | ----------- | -------- | ---------- | ---- |\n| 654        | 656         | 756      | 658        | 816  |\n\n服装 613\n\n| 休闲 / 流行服饰 | 正装 / 礼服 | 传统 / 民族服饰 | 配饰 | 鞋履设计 | 儿童服饰 | 其他服装 | 文章 |\n| --------------- | ----------- | --------------- | ---- | -------- | -------- | -------- | ---- |\n| 672             | 671         | 814             | 677  | 676      | 673      | 680      | 815  |\n\n其他 44\n\n| 文案 / 策划 | VR 设计 | 独立游戏 | 其他 | 文章 |\n| ----------- | ------- | -------- | ---- | ---- |\n| 417         | 798     | 683      | 45   | 824  |\n\n推荐等级 recommendLevel\n\n| 全部 | 编辑精选 | 首页推荐 | 全部推荐 |\n| ---- | -------- | -------- | -------- |\n| 0    | 2        | 3        | 1        |",
+        "description": "查看 **精选** 分类下的全部内容，其他参数选择默认，可直接使用路由 [`/zcool/discover/0`](https://rsshub.app/zcool/discover/0)\n\n查看 **精选** 分类下的 **运营设计** 子分类全部内容，其他参数选择默认，可直接使用路由 [`/zcool/discover/0/617`](https://rsshub.app/zcool/discover/0/617)\n\n在 **精选** 分类下的 **运营设计** 子分类全部内容基础上，筛选出有 **视频**，可直接使用路由 [`/zcool/discover/0/617/1`](https://rsshub.app/zcool/discover/0/617/1)\n\n在 **精选** 分类下的 **运营设计** 子分类全部内容基础上，筛选出有 **视频**，且城市选择 **北京**，可直接使用路由 [`/zcool/discover/0/617/1/北京`](https://rsshub.app/zcool/discover/0/617/1/北京)\n\n::: tip\n下方仅提供 **分类及其子分类** 参数的代码。**学校** 参数的代码可以在 [站酷发现页](https://www.zcool.com.cn/discover) 中选择跳转后，从浏览器地址栏中找到。\n:::\n\n分类 cate\n\n| 精选 | 平面 | 插画 | UI | 网页 | 摄影 | 三维 | 影视 | 空间 | 工业 / 产品 | 动漫 | 纯艺术 | 手工艺 | 服装 | 其他 | AI 创作 |\n| ---- | ---- | ---- | -- | ---- | ---- | ---- | ---- | ---- | ----------- | ---- | ------ | ------ | ---- | ---- | ------- |\n| 0    | 8    | 1    | 17 | 607  | 33   | 24   | 610  | 609  | 499         | 608  | 612    | 611    | 613  | 44   | 827     |\n\n子分类 subCate\n\n精选 0\n\n| 运营设计 | 包装 | 动画 / 影视 | 人像摄影 | 商业插画 | 电商 | APP 界面 | 艺术插画 | 家装设计 | 海报 | 文章   |\n| -------- | ---- | ----------- | -------- | -------- | ---- | -------- | -------- | -------- | ---- | ------ |\n| 617      | 9    | 30          | 34       | 2        | 616  | 757      | 292      | 637      | 10   | 809824 |\n\n平面 8\n\n| 包装 | 海报 | 品牌 | IP 形象 | 字体 / 字形 | Logo | 书籍 / 画册 | 宣传物料 | 图案 | 信息图表 | PPT/Keynote | 其他平面 | 文章 |\n| ---- | ---- | ---- | ------- | ----------- | ---- | ----------- | -------- | ---- | -------- | ----------- | -------- | ---- |\n| 9    | 10   | 15   | 779     | 14          | 13   | 12          | 534      | 624  | 625      | 626         | 11       | 809  |\n\n插画 1\n\n| 商业插画 | 概念设定 | 游戏原画 | 绘本 | 儿童插画 | 艺术插画 | 创作习作 | 新锐潮流插画 | 像素画 | 文章 |\n| -------- | -------- | -------- | ---- | -------- | -------- | -------- | ------------ | ------ | ---- |\n| 2        | 5        | 685      | 631  | 684      | 292      | 7        | 3            | 4      | 819  |\n\nUI 17\n\n| APP 界面 | 游戏 UI | 软件界面 | 图标 | 主题 / 皮肤 | 交互 / UE | 动效设计 | 闪屏 / 壁纸 | 其他 UI | 文章 |\n| -------- | ------- | -------- | ---- | ----------- | --------- | -------- | ----------- | ------- | ---- |\n| 757      | 692     | 621      | 20   | 19          | 623       | 797      | 21          | 23      | 822  |\n\n网页 607\n\n| 电商 | 企业官网 | 游戏 / 娱乐 | 运营设计 | 移动端网页 | 门户网站 | 个人网站 | 其他网页 | 文章 |\n| ---- | -------- | ----------- | -------- | ---------- | -------- | -------- | -------- | ---- |\n| 616  | 614      | 693         | 617      | 777        | 615      | 618      | 620      | 823  |\n\n摄影 33\n\n| 人像摄影 | 风光摄影 | 人文 / 纪实摄影 | 美食摄影 | 产品摄影 | 环境 / 建筑摄影 | 时尚 / 艺术摄影 | 修图 / 后期 | 宠物摄影 | 婚礼摄影 | 其他摄影 | 文章 |\n| -------- | -------- | --------------- | -------- | -------- | --------------- | --------------- | ----------- | -------- | -------- | -------- | ---- |\n| 34       | 35       | 36              | 825      | 686      | 38              | 800             | 687         | 40       | 808      | 43       | 810  |\n\n三维 24\n\n| 动画 / 影视 | 机械 / 交通 | 人物 / 生物 | 产品 | 场景 | 建筑 / 空间 | 其他三维 | 文章 |\n| ----------- | ----------- | ----------- | ---- | ---- | ----------- | -------- | ---- |\n| 30          | 25          | 27          | 807  | 26   | 29          | 32       | 818  |\n\n影视 610\n\n| 短片 | Motion Graphic | 宣传片 | 影视后期 | 栏目片头 | MV  | 设定 / 分镜 | 其他影视 | 文章 |\n| ---- | -------------- | ------ | -------- | -------- | --- | ----------- | -------- | ---- |\n| 645  | 649            | 804    | 646      | 647      | 644 | 650         | 651      | 817  |\n\n空间 609\n\n| 家装设计 | 酒店餐饮设计 | 商业空间设计 | 建筑设计 | 舞台美术 | 展陈设计 | 景观设计 | 其他空间 | 文章 |\n| -------- | ------------ | ------------ | -------- | -------- | -------- | -------- | -------- | ---- |\n| 637      | 811          | 641          | 636      | 638      | 639      | 640      | 642      | 812  |\n\n工业 / 产品 499\n\n| 生活用品 | 电子产品 | 交通工具 | 工业用品 / 机械 | 人机交互 | 玩具 | 其他工业 / 产品 | 文章 |\n| -------- | -------- | -------- | --------------- | -------- | ---- | --------------- | ---- |\n| 508      | 506      | 509      | 511             | 510      | 689  | 514             | 813  |\n\n动漫 608\n\n| 短篇 / 格漫 | 中 / 长篇漫画 | 网络表情 | 单幅漫画 | 动画片 | 其他动漫 | 文章 |\n| ----------- | ------------- | -------- | -------- | ------ | -------- | ---- |\n| 628         | 629           | 632      | 627      | 633    | 635      | 820  |\n\n纯艺术 612\n\n| 绘画 | 雕塑 | 书法 | 实验艺术 | 文章 |\n| ---- | ---- | ---- | -------- | ---- |\n| 659  | 662  | 668  | 657      | 821  |\n\n手工艺 611\n\n| 工艺品设计 | 手办 / 模玩 | 首饰设计 | 其他手工艺 | 文章 |\n| ---------- | ----------- | -------- | ---------- | ---- |\n| 654        | 656         | 756      | 658        | 816  |\n\n服装 613\n\n| 休闲 / 流行服饰 | 正装 / 礼服 | 传统 / 民族服饰 | 配饰 | 鞋履设计 | 儿童服饰 | 其他服装 | 文章 |\n| --------------- | ----------- | --------------- | ---- | -------- | -------- | -------- | ---- |\n| 672             | 671         | 814             | 677  | 676      | 673      | 680      | 815  |\n\n其他 44\n\n| 文案 / 策划 | VR 设计 | 独立游戏 | 其他 | 文章 |\n| ----------- | ------- | -------- | ---- | ---- |\n| 417         | 798     | 683      | 45   | 824  |\n\nAI 创作 827\n\n| AI 作品 | 文章 |\n| ------- | ---- |\n| 828     | 829  |\n\n推荐等级 recommendLevel\n\n| 全部 | 编辑精选 | 首页推荐 | 全部推荐 |\n| ---- | -------- | -------- | -------- |\n| 0    | 2        | 3        | 1        |",
         "location": "discover.ts",
         "module": "() => import('@/routes/zcool/discover.ts')"
       },
@@ -174437,9 +174447,9 @@
           "design"
         ],
         "view": 2,
-        "example": "/zcool/user/baiyong",
+        "example": "/zcool/user/531343",
         "parameters": {
-          "uid": "个性域名前缀或者用户ID"
+          "uid": "用户 ID，即个人主页 `https://www.zcool.com.cn/u/` 后的部分"
         },
         "features": {
           "requireConfig": false,
@@ -174458,7 +174468,7 @@
           }
         ],
         "name": "用户作品",
-        "description": "例如:\n\n站酷的个人主页 `https://baiyong.zcool.com.cn` 对应 rss 路径 `/zcool/user/baiyong`\n\n站酷的个人主页 `https://www.zcool.com.cn/u/568339` 对应 rss 路径 `/zcool/user/568339`",
+        "description": "站酷的个人主页 `https://www.zcool.com.cn/u/568339` 对应 rss 路径 `/zcool/user/568339`。站酷已停用个性域名，如 `https://baiyong.zcool.com.cn`，请改用用户 ID",
         "maintainers": [
           "junbaor"
         ],
